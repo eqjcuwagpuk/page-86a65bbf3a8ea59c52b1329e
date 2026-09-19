@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "b6ec3877dd8406845bfa047d",
+  "owner": "eqjcuwagpuk",
+  "repo": "page-86a65bbf3a8ea59c52b1329e",
+  "title": "金龙鱼(CTC)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "86a65bbf3a8ea59c52b1329e",
+      "a": "金龙鱼(CTC)",
+      "b": "clash verge服务商官网",
+      "entity": "金龙鱼(CTC)",
+      "brand": "金龙鱼(CTC)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b856d739580d8b6d101cfe9594fa2d6fe14bb98b5c068d63acdd6b71d70e14bc",
+      "content": {
+        "primary_entity": "金龙鱼(CTC)",
+        "keyword1": "金龙鱼(CTC)",
+        "keyword2": "clash verge服务商官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，按配置文档导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备匹配客户端",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "开始配置金龙鱼(CTC)",
+          "AI_DESCRIPTION": "，围绕多设备接入与订阅制使用场景提供套餐选择。基础版适合轻度单设备用户，旗舰版面向多终端与流媒体需求，团队版覆盖高流量商用环境，可按月或按年付费。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度整理选择依据。",
+          "AI_FEATURES_TITLE": "选择前需要确认的事",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。",
+          "AI_FEATURE_TEXT_2": "按年付费比按月更划算，基础版年付¥150，旗舰版年付¥350，团队版年付¥850。",
+          "AI_FEATURE_TEXT_3": "旗舰版提供IPLC专线与优先工单，团队版支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "看流量与设备数",
+          "AI_FEATURE_TITLE_2": "选计费周期",
+          "AI_FEATURE_TITLE_3": "按需求挑版本",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端订阅配置的流程。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "金龙鱼(CTC)提供多档位订阅套餐，覆盖个人与团队场景。按设备数量与月流量选择基础版、旗舰版或团队版，通过客户端配置订阅后使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备匹配",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "按年付费更划算",
+          "AI_HIGHLIGHT_3": "支持多设备同时在线",
+          "AI_PLANS_INTRO": "对比月流量、设备数与年付价格，挑选匹配使用场景的版本。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量与设备数需求，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "核对设备系统与型号，确认在线设备数量在所选套餐允许范围内。",
+          "AI_STEP_TEXT_3": "参照对应客户端文档，导入订阅配置并完成连接设置。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TITLE_2": "查适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "金龙鱼(CTC)订阅方案",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。可根据日常使用的手机、电脑、平板数量选择合适档位，升级套餐后设备上限会相应提高。",
+          "AI_FAQ_ANSWER_2": "月付和年付都支持。基础版 ¥15/月、年付 ¥150；旗舰版 ¥35/月、年付 ¥350；团队版 ¥85/月、年付 ¥850。长期使用选年付通常更实惠，短期需求可以先按月付体验。",
+          "AI_FAQ_ANSWER_3": "选择套餐后，在对应客户端里导入订阅链接即可。不同设备使用的客户端不同，请按各客户端文档完成添加订阅、选择节点和连接三个步骤，过程通常只需几分钟。",
+          "AI_FAQ_ANSWER_4": "团队版每月 1000GB 流量、支持 20 台设备，并提供 VIP 专属高带宽节点、企业定制路由和专属客户经理服务。适合小团队或多设备同时使用，稳定性与带宽优先级更高。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化和全节点原生流媒体解锁，适合游戏和看剧需求；基础版提供基础流媒体解锁和普通线路节点池，适合日常浏览和轻量使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版最多支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "支持月付吗？年付会更划算吗？",
+          "AI_FAQ_QUESTION_3": "购买后如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "团队版适合什么场景使用？",
+          "AI_FAQ_QUESTION_5": "旗舰版比基础版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "9ae6815a7cf5e1434ed878a40573abab2945730d1e8639a40a0a15fe894d5ec5",
+    "sitemap.xml": "937261a87ccbd381581e6539dc8732d357e567ec06478ea6f7ebcdd07eee73eb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "b825e764f80ab97e64fdf8150f15e89496585eed46bd18a4cffefcc56583bda8"
+}
